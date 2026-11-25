@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2018,2026 The LineageOS Project
+                   2026 Project Kernel Panic
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+    <!-- ZRAM Size -->
+    <string-array name="zram_size_entries">
+        <item>@string/zram_disabled</item>
+        <item>@string/zram_size_2gb</item>
+        <item>@string/zram_size_4gb</item>
+        <item>@string/zram_size_6gb</item>
+        <item>@string/zram_size_8gb</item>
+        <item>@string/zram_size_dynamic</item>
+    </string-array>
+    <string-array name="zram_size_values">
+        <item>0</item>
+        <item>2</item>
+        <item>4</item>
+        <item>6</item>
+        <item>8</item>
+        <item>-1</item>
+    </string-array>
+
+    <!-- ZRAM Compression -->
+    <string-array name="zram_compression_entries">
+        <item>lz4 (default)</item>
+        <item>lzo</item>
+        <item>lzo-rle</item>
+        <item>zstd</item>
+    </string-array>
+    <string-array name="zram_compression_values">
+        <item>lz4</item>
+        <item>lzo</item>
+        <item>lzo-rle</item>
+        <item>zstd</item>
+    </string-array>
+</resources>

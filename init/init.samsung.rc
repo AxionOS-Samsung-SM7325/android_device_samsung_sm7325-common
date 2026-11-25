@@ -270,6 +270,13 @@ on boot
 
     chown system system /sys/class/power_supply/battery/gps
 
+    # Permissions for battery Charge Boost
+    chown system system /sys/class/power_supply/battery/siop_level
+    chmod 0664 /sys/class/power_supply/battery/siop_level
+    chown system system /sys/class/power_supply/battery/hv_charger_set
+    chmod 0664 /sys/class/power_supply/battery/hv_charger_set
+    chown system system /sys/class/power_supply/battery/system_temp_level
+    chmod 0664 /sys/class/power_supply/battery/system_temp_level
 service factory_ssc /vendor/bin/factory.ssc
     class core
     user system

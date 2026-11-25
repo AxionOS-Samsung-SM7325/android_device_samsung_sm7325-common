@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+                   2026 Project Kernel Panic
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+    <!-- App Name -->
+    <string name="device_settings_app_name">Cài đặt thiết bị</string>
+
+    <!-- ZRAM Settings -->
+    <string name="zram_size_title">Kích thước ZRAM</string>
+    <string name="zram_size_summary">Cấu hình dung lượng bộ nhớ hoán đổi ZRAM</string>
+    <string name="zram_disabled">Đã tắt</string>
+    <string name="zram_size_dynamic">Tự động (mặc định)</string>
+    <string name="zram_size_2gb">2 GB</string>
+    <string name="zram_size_4gb">4 GB</string>
+    <string name="zram_size_6gb">6 GB</string>
+    <string name="zram_size_8gb">8 GB</string>
+    <string name="zram_summary">Tùy chỉnh dung lượng hoán đổi ZRAM và mức độ hoán đổi bộ nhớ (swappiness)</string>
+    <string name="zram_change_applied">Đã lưu cài đặt ZRAM</string>
+    <string name="zram_reboot_recommended">Để thay đổi kích thước ZRAM có hiệu lực, vui lòng khởi động lại thiết bị</string>
+    <string name="zram_compression_title">Thuật toán nén</string>
+    <string name="zram_compression_summary">Chọn thuật toán nén cho ZRAM</string>
+    <string name="swappiness_title">Độ nhạy hoán đổi (Swappiness)</string>
+    <string name="swappiness_summary">Điều chỉnh mức độ kernel chủ động hoán đổi trang nhớ (mặc định: 60)</string>
+    <string name="advanced_settings">Cài đặt nâng cao</string>
+
+    <!-- Charge Boost -->
+    <string name="charge_boost_title">Tăng tốc sạc (Charge Boost)</string>
+    <string name="charge_boost_summary">Sạc có dây nhanh hơn</string>
+    <string name="charge_boost_switch_summary">Duy trì công suất sạc có dây tối đa (25W AFC/PD) không bị giới hạn nhiệt</string>
+    <string name="charge_boost_unsupported">Không được hỗ trợ trên thiết bị này</string>
+    <string name="charge_boost_force_auth_title">Buộc xác thực bộ sạc nhanh</string>
+    <string name="charge_boost_force_auth_summary">Thử nghiệm. Kích hoạt giao thức sạc nhanh điện áp cao 9V/25W AFC/PD với củ sạc tương thích.</string>
+    <string name="charge_boost_footer">Thiết bị có thể ấm hơn khi sạc nhanh. Tính năng tăng tốc sẽ tự động tạm dừng khi nhiệt độ pin vượt quá 42°C và tự khôi phục khi giảm dưới 40°C. Củ sạc phải hỗ trợ chuẩn sạc nhanh Samsung (AFC/PD), tốc độ sạc bị giới hạn ở ngưỡng tối đa phần cứng hỗ trợ (25W).</string>
+    <string name="tile_on">Bật</string>
+    <string name="tile_off">Tắt</string>
+</resources>

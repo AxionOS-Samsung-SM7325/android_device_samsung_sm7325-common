@@ -31,37 +31,72 @@
 #=============================================================================
 
 function configure_zram_parameters() {
-	MemTotalStr=`cat /proc/meminfo | grep MemTotal`
-	MemTotal=${MemTotalStr:16:8}
+	local zramSizeGB=$(getprop persist.vendor.zram.size)
+	local zramComp=$(getprop persist.vendor.zram.comp_algorithm)
+	local swappiness=$(getprop persist.vendor.vm.swappiness)
 
-	low_ram=`getprop ro.config.low_ram`
+	# Set swappiness
+	echo ${swappiness:-100} > /proc/sys/vm/swappiness
 
-	# Zram disk - 75% for Go and < 2GB devices .
-	# For >2GB Non-Go devices, size = 50% of RAM size. Limit the size to 4GB.
-	# And enable lz4 zram compression for Go targets.
+	case "$zramSizeGB" in
+		0)
+			echo "ZRAM disabled by user choice."
+			if grep -q "/dev/block/zram0" /proc/swaps; then
+				swapoff /dev/block/zram0
+			fi
+			echo 1 > /sys/block/zram0/reset
+			return
+			;;
+		2)
+			zRamSizeMB=2048
+			;;
+		4)
+			zRamSizeMB=4096
+			;;
+		6)
+			zRamSizeMB=6144
+			;;
+		8)
+			zRamSizeMB=8192
+			;;
+		*)
+			MemTotalStr=`cat /proc/meminfo | grep MemTotal`
+			MemTotal=${MemTotalStr:16:8}
 
-	let RamSizeGB="( $MemTotal / 1048576 ) + 1"
-	diskSizeUnit=M
-	if [ $RamSizeGB -le 2 ]; then
-		let zRamSizeMB="( $RamSizeGB * 1024 ) * 3 / 4"
-	else
-		let zRamSizeMB="( $RamSizeGB * 1024 ) / 2"
-	fi
+			# Zram disk - 75% for Go and < 2GB devices .
+			# For >2GB Non-Go devices, size = 50% of RAM size. Limit the size to 4GB.
+			let RamSizeGB="( $MemTotal / 1048576 ) + 1"
+			diskSizeUnit=M
+			if [ $RamSizeGB -le 2 ]; then
+				let zRamSizeMB="( $RamSizeGB * 1024 ) * 3 / 4"
+			else
+				let zRamSizeMB="( $RamSizeGB * 1024 ) / 2"
+			fi
 
-	# use MB avoid 32 bit overflow
-	if [ $zRamSizeMB -gt 4096 ]; then
-		let zRamSizeMB=4096
-	fi
-
-	if [ "$low_ram" == "true" ]; then
-		echo lz4 > /sys/block/zram0/comp_algorithm
-	fi
+			# use MB avoid 32 bit overflow
+			if [ $zRamSizeMB -gt 4096 ]; then
+				let zRamSizeMB=4096
+			fi
+			;;
+	esac
 
 	if [ -f /sys/block/zram0/disksize ]; then
+		if grep -q "/dev/block/zram0" /proc/swaps; then
+			swapoff /dev/block/zram0
+		fi
+		echo 1 > /sys/block/zram0/reset
+
+		# Set compression algorithm
+		if [ -n "$zramComp" ] && grep -q "$zramComp" /sys/block/zram0/comp_algorithm; then
+			echo "$zramComp" > /sys/block/zram0/comp_algorithm
+		else
+			echo "lz4" > /sys/block/zram0/comp_algorithm
+		fi
+
 		if [ -f /sys/block/zram0/use_dedup ]; then
 			echo 1 > /sys/block/zram0/use_dedup
 		fi
-		echo "$zRamSizeMB""$diskSizeUnit" > /sys/block/zram0/disksize
+		echo "$zRamSizeMB""M" > /sys/block/zram0/disksize
 
 		# ZRAM may use more memory than it saves if SLAB_STORE_USER
 		# debug option is enabled.
@@ -126,7 +161,7 @@ function configure_memory_parameters() {
 
 	configure_zram_parameters
 	configure_read_ahead_kb_values
-	echo 100 > /proc/sys/vm/swappiness
+	echo $(getprop persist.vendor.vm.swappiness 100) > /proc/sys/vm/swappiness
 
         # Disable wsf  beacause we are using efk.
         # wsf Range : 1..1000. So set to bare minimum value 1.

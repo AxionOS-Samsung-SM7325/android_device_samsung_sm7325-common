@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2018-2021 The LineageOS Project
+                   2026 Project Kernel Panic
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+    <!-- App Name -->
+    <string name="device_settings_app_name">Device Settings</string>
+
+    <!-- ZRAM Settings -->
+    <string name="zram_size_title">ZRAM size</string>
+    <string name="zram_size_summary">Configure ZRAM swap size</string>
+    <string name="zram_disabled">Disabled</string>
+    <string name="zram_size_dynamic">Dynamic (default)</string>
+    <string name="zram_size_2gb">2 GB</string>
+    <string name="zram_size_4gb">4 GB</string>
+    <string name="zram_size_6gb">6 GB</string>
+    <string name="zram_size_8gb">8 GB</string>
+    <string name="zram_summary">Configure ZRAM swap memory and swappiness</string>
+    <string name="zram_change_applied">ZRAM setting saved</string>
+    <string name="zram_reboot_recommended">For ZRAM size changes to take effect, please reboot your device</string>
+    <string name="zram_compression_title">Compression algorithm</string>
+    <string name="zram_compression_summary">Choose ZRAM compression algorithm</string>
+    <string name="swappiness_title">Swappiness</string>
+    <string name="swappiness_summary">Adjust how aggressively the kernel swaps memory pages (default: 60)</string>
+    <string name="swappiness_value">%1$d</string>
+    <string name="advanced_settings">Advanced settings</string>
+
+    <!-- Charge Boost -->
+    <string name="charge_boost_title">Charge Boost</string>
+    <string name="charge_boost_summary">Faster wired charging</string>
+    <string name="charge_boost_switch_summary">Keep charging at maximum speed without thermal throttling</string>
+    <string name="charge_boost_unsupported">Not supported on this device</string>
+    <string name="charge_boost_force_auth_title">Force fast charger negotiation</string>
+    <string name="charge_boost_force_auth_summary">Experimental. Force high-voltage 9V/25W AFC/PD authentication with compatible chargers.</string>
+    <string name="charge_boost_footer">The device may get warmer while fast charging. The boost automatically pauses when battery temperature exceeds 42°C and resumes below 40°C. The charger must support Samsung Super Fast Charging (AFC/PD), and speed is capped at the phone\'s hardware limit (25W).</string>
+    <string name="tile_on">On</string>
+    <string name="tile_off">Off</string>
+</resources>

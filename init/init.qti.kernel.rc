@@ -158,8 +158,16 @@ service kernel-post-boot /vendor/bin/sh /vendor/bin/init.kernel.post_boot.sh
     disabled
     oneshot
 
+on property:persist.vendor.vm.swappiness=*
+    write /proc/sys/vm/swappiness ${persist.vendor.vm.swappiness}
+
 on property:sys.boot_completed=1
     write /dev/kmsg "Boot completed "
+
+    # Allow system to modify swappiness
+    chown system system /proc/sys/vm/swappiness
+    chmod 0660 /proc/sys/vm/swappiness
+
     #Reset read ahead for dm-0, dm-1 and dm-2 to 512kb
     write /sys/block/dm-0/queue/read_ahead_kb 512
     write /sys/block/dm-1/queue/read_ahead_kb 512
