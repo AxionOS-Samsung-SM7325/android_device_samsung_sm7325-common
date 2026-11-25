@@ -48,4 +48,14 @@
     <string name="charge_boost_footer">The device may get warmer while fast charging. The boost automatically pauses when battery temperature exceeds 42°C and resumes below 40°C. The charger must support Samsung Super Fast Charging (AFC/PD), and speed is capped at the phone\'s hardware limit (25W).</string>
     <string name="tile_on">On</string>
     <string name="tile_off">Off</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Bypass Charging</string>
+    <string name="bypass_charging_summary">Power device directly without charging battery</string>
+    <string name="bypass_charging_switch_title">Enable Bypass Charging</string>
+    <string name="bypass_charging_switch_summary">Draw power directly from charger to eliminate battery heat and degradation during gaming or heavy workloads</string>
+    <string name="bypass_charging_footer">When enabled, power from the charger is supplied directly to the system hardware while halting battery charging. This keeps the phone cool during heavy gaming or prolonged usage. Bypass charging is automatically suspended if battery level drops below 5%% to protect battery health.</string>
+    <string name="bypass_charging_qs_title">Bypass Charging</string>
+    <string name="bypass_charging_toast_enabled">Bypass charging enabled (active when plugged in)</string>
+    <string name="bypass_charging_toast_disabled">Bypass charging disabled</string>
 </resources>

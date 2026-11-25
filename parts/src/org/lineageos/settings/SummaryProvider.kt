@@ -10,6 +10,7 @@ import android.content.ContentValues
 import android.database.Cursor
 import android.net.Uri
 import android.os.Bundle
+import org.lineageos.settings.charge.BypassChargingUtils
 import org.lineageos.settings.charge.ChargeBoostUtils
 import org.lineageos.settings.zram.ZramUtils
 
@@ -27,6 +28,13 @@ class SummaryProvider : ContentProvider() {
         val summary = when (method) {
             METHOD_CHARGE_BOOST -> context.getString(
                 if (ChargeBoostUtils.isSupported() && ChargeBoostUtils.isEnabled(context)) {
+                    R.string.tile_on
+                } else {
+                    R.string.tile_off
+                }
+            )
+            METHOD_BYPASS_CHARGING -> context.getString(
+                if (BypassChargingUtils.isSupported() && BypassChargingUtils.isEnabled(context)) {
                     R.string.tile_on
                 } else {
                     R.string.tile_off
@@ -66,6 +74,7 @@ class SummaryProvider : ContentProvider() {
     companion object {
         private const val KEY_SUMMARY = "com.android.settings.summary"
         private const val METHOD_CHARGE_BOOST = "chargeBoostSummary"
+        private const val METHOD_BYPASS_CHARGING = "bypassChargingSummary"
         private const val METHOD_ZRAM = "zramSummary"
     }
 }

@@ -47,4 +47,14 @@
     <string name="charge_boost_footer">Thiết bị có thể ấm hơn khi sạc nhanh. Tính năng tăng tốc sẽ tự động tạm dừng khi nhiệt độ pin vượt quá 42°C và tự khôi phục khi giảm dưới 40°C. Củ sạc phải hỗ trợ chuẩn sạc nhanh Samsung (AFC/PD), tốc độ sạc bị giới hạn ở ngưỡng tối đa phần cứng hỗ trợ (25W).</string>
     <string name="tile_on">Bật</string>
     <string name="tile_off">Tắt</string>
+
+    <!-- Bypass Charging -->
+    <string name="bypass_charging_title">Sạc nhánh (Bypass Charging)</string>
+    <string name="bypass_charging_summary">Cấp nguồn trực tiếp cho máy mà không sạc vào pin</string>
+    <string name="bypass_charging_switch_title">Bật sạc nhánh (Bypass Charging)</string>
+    <string name="bypass_charging_switch_summary">Lấy điện trực tiếp từ bộ sạc để triệt tiêu nhiệt độ pin và chống chai pin khi chơi game hoặc tác vụ nặng</string>
+    <string name="bypass_charging_footer">Khi bật, nguồn điện từ củ sạc sẽ nuôi trực tiếp bo mạch của thiết bị và ngừng sạc vào pin. Điều này giúp máy luôn mát mẻ khi chơi game hoặc sử dụng liên tục trong thời gian dài. Tính năng sẽ tự ngắt bảo vệ nếu mức pin xuống dưới 5%%.</string>
+    <string name="bypass_charging_qs_title">Sạc nhánh</string>
+    <string name="bypass_charging_toast_enabled">Đã bật sạc nhánh (kích hoạt khi cắm sạc)</string>
+    <string name="bypass_charging_toast_disabled">Đã tắt sạc nhánh</string>
 </resources>

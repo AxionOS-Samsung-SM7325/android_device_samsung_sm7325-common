@@ -93,6 +93,43 @@
                 android:value="content://org.lineageos.settings.summary/chargeBoostSummary" />
         </activity>
 
+        <!-- Bypass Charging -->
+        <activity
+            android:name=".charge.BypassChargingActivity"
+            android:label="@string/bypass_charging_title"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.android.settings.action.IA_SETTINGS" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.battery" />
+            <meta-data
+                android:name="com.android.settings.icon"
+                android:resource="@drawable/ic_settings_bypass_charging" />
+            <meta-data
+                android:name="com.android.settings.icon_tintable"
+                android:value="true" />
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/bypass_charging_summary" />
+            <meta-data
+                android:name="com.android.settings.summary_uri"
+                android:value="content://org.lineageos.settings.summary/bypassChargingSummary" />
+        </activity>
+
+        <service
+            android:name=".charge.BypassChargingTileService"
+            android:icon="@drawable/ic_qs_bypass_charging"
+            android:label="@string/bypass_charging_qs_title"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
         <service
             android:name=".charge.ChargeBoostService"
             android:exported="false" />

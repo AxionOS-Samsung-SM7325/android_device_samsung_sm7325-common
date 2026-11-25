@@ -23,6 +23,9 @@ class ChargeBoostService : Service() {
     private val applyAll = Runnable {
         ChargeBoostUtils.nudgeAuthentication(this)
         ChargeBoostUtils.applyBoost(this)
+        if (BypassChargingUtils.isEnabled(this)) {
+            BypassChargingUtils.applyBypass(this, true)
+        }
     }
 
     private val receiver = object : BroadcastReceiver() {
