@@ -1338,4 +1338,7 @@
          This can be overridden to false for devices which can't send stk sms message via
          framework, but would be sent via modem. -->
     <bool name="config_stk_sms_send_support">true</bool>
+
+    <!-- Flag specifying whether VT (Video Telephony) is available on device -->
+    <bool name="config_device_vt_available">true</bool>
 </resources>
