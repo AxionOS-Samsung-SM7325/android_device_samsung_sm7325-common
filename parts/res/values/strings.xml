@@ -71,4 +71,14 @@
     <string name="thermal_profile_streaming">Streaming</string>
     <string name="thermal_profile_browser">Browser</string>
     <string name="thermal_profile_camera">Camera</string>
+    <string name="thermal_search_apps">Search apps…</string>
+    <string name="thermal_live_cpu">Big / Prime</string>
+    <string name="thermal_live_gpu">GPU</string>
+    <string name="thermal_live_temp">Temp</string>
+    <string name="thermal_profile_default_desc">Balanced</string>
+    <string name="thermal_profile_gaming_desc">1.5–2.4 GHz</string>
+    <string name="thermal_profile_benchmark_desc">Max 2.4 GHz</string>
+    <string name="thermal_profile_streaming_desc">Capped 1.8 GHz</string>
+    <string name="thermal_profile_browser_desc">Cool 1.5 GHz</string>
+    <string name="thermal_profile_camera_desc">ISP priority</string>
 </resources>

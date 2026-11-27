@@ -70,4 +70,14 @@
     <string name="thermal_profile_streaming">Xem video</string>
     <string name="thermal_profile_browser">Trình duyệt</string>
     <string name="thermal_profile_camera">Máy ảnh</string>
+    <string name="thermal_search_apps">Tìm ứng dụng…</string>
+    <string name="thermal_live_cpu">Big / Prime</string>
+    <string name="thermal_live_gpu">GPU</string>
+    <string name="thermal_live_temp">Nhiệt độ</string>
+    <string name="thermal_profile_default_desc">Cân bằng</string>
+    <string name="thermal_profile_gaming_desc">1.5–2.4 GHz</string>
+    <string name="thermal_profile_benchmark_desc">Tối đa 2.4 GHz</string>
+    <string name="thermal_profile_streaming_desc">Giới hạn 1.8 GHz</string>
+    <string name="thermal_profile_browser_desc">Mát máy 1.5 GHz</string>
+    <string name="thermal_profile_camera_desc">Ưu tiên ISP</string>
 </resources>

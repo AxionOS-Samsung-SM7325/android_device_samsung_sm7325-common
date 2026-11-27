@@ -30,3 +30,6 @@ binder_call(system_app, hal_wifi_supplicant_default)
 binder_call(system_app, vold)
 
 dontaudit system_app vendor_default_prop:file { getattr open read map };
+# GPU Telemetry
+allow system_app vendor_sysfs_kgsl:dir search;
+allow system_app vendor_sysfs_kgsl:file r_file_perms;
