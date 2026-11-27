@@ -12,6 +12,7 @@ import android.net.Uri
 import android.os.Bundle
 import org.lineageos.settings.charge.BypassChargingUtils
 import org.lineageos.settings.charge.ChargeBoostUtils
+import org.lineageos.settings.thermal.ThermalUtils
 import org.lineageos.settings.zram.ZramUtils
 
 /**
@@ -51,6 +52,9 @@ class SummaryProvider : ContentProvider() {
                     else -> context.getString(R.string.zram_size_dynamic)
                 }
             }
+            METHOD_THERMAL -> context.getString(
+                ThermalUtils.getProfileLabelRes(ThermalUtils.getManualProfile(context))
+            )
             else -> return null
         }
         return Bundle().apply { putString(KEY_SUMMARY, summary) }
@@ -76,5 +80,6 @@ class SummaryProvider : ContentProvider() {
         private const val METHOD_CHARGE_BOOST = "chargeBoostSummary"
         private const val METHOD_BYPASS_CHARGING = "bypassChargingSummary"
         private const val METHOD_ZRAM = "zramSummary"
+        private const val METHOD_THERMAL = "thermalSummary"
     }
 }

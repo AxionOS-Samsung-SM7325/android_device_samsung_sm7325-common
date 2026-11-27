@@ -58,4 +58,17 @@
     <string name="bypass_charging_qs_title">Bypass Charging</string>
     <string name="bypass_charging_toast_enabled">Bypass charging enabled (active when plugged in)</string>
     <string name="bypass_charging_toast_disabled">Bypass charging disabled</string>
+    <!-- Performance / Thermal Profiles -->
+    <string name="thermal_title">Performance profiles</string>
+    <string name="thermal_summary">Adjust CPU/GPU performance profiles</string>
+    <string name="thermal_tile_title">Performance profile</string>
+    <string name="thermal_manual_section">Active profile</string>
+    <string name="thermal_per_app_section">Per-app profiles</string>
+    <string name="thermal_footer">Selecting a non-default profile locks it until switched back to Default. Per-app profiles apply automatically when the active profile is Default.</string>
+    <string name="thermal_profile_default">Default</string>
+    <string name="thermal_profile_gaming">Gaming</string>
+    <string name="thermal_profile_benchmark">Benchmark</string>
+    <string name="thermal_profile_streaming">Streaming</string>
+    <string name="thermal_profile_browser">Browser</string>
+    <string name="thermal_profile_camera">Camera</string>
 </resources>

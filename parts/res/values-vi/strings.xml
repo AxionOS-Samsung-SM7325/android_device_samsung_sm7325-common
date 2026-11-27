@@ -57,4 +57,17 @@
     <string name="bypass_charging_qs_title">Sạc nhánh</string>
     <string name="bypass_charging_toast_enabled">Đã bật sạc nhánh (kích hoạt khi cắm sạc)</string>
     <string name="bypass_charging_toast_disabled">Đã tắt sạc nhánh</string>
+    <!-- Performance / Thermal Profiles -->
+    <string name="thermal_title">Chế độ hiệu năng</string>
+    <string name="thermal_summary">Chỉnh hiệu năng CPU/GPU theo nhu cầu</string>
+    <string name="thermal_tile_title">Hiệu năng</string>
+    <string name="thermal_manual_section">Chế độ đang chọn</string>
+    <string name="thermal_per_app_section">Theo từng ứng dụng</string>
+    <string name="thermal_footer">Khi chọn chế độ khác Mặc định, máy sẽ giữ nguyên cấu hình đó đến khi bạn chuyển lại Mặc định. Cấu hình theo ứng dụng tự chạy khi đang ở Mặc định.</string>
+    <string name="thermal_profile_default">Mặc định</string>
+    <string name="thermal_profile_gaming">Chơi game</string>
+    <string name="thermal_profile_benchmark">Benchmark</string>
+    <string name="thermal_profile_streaming">Xem video</string>
+    <string name="thermal_profile_browser">Trình duyệt</string>
+    <string name="thermal_profile_camera">Máy ảnh</string>
 </resources>

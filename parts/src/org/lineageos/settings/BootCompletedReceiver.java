@@ -25,6 +25,7 @@ import android.util.Log;
 
 import org.lineageos.settings.charge.BypassChargingUtils;
 import org.lineageos.settings.charge.ChargeBoostUtils;
+import org.lineageos.settings.thermal.ThermalUtils;
 
 public class BootCompletedReceiver extends BroadcastReceiver {
 
@@ -36,5 +37,6 @@ public class BootCompletedReceiver extends BroadcastReceiver {
         if (DEBUG) Log.d(TAG, "Received boot completed intent");
         ChargeBoostUtils.INSTANCE.startService(context);
         BypassChargingUtils.INSTANCE.restoreOnBoot(context);
+        ThermalUtils.INSTANCE.startService(context);
     }
 }
