@@ -25,7 +25,7 @@ allow hal_power_default sysfs_touchscreen_writable:file rw_file_perms;
 allow hal_power_default sysfs_devices_system_cpu:file rw_file_perms;
 
 # /sys/devices/platform/soc/5000000.qcom,kgsl-3d0/kgsl/kgsl-3d0/max_pwrlevel
-allow hal_power_default vendor_sysfs_kgsl:file { write open };
+allow hal_power_default vendor_sysfs_kgsl:file rw_file_perms;
 allow hal_power_default vendor_sysfs_kgsl:lnk_file read;
 
 # /sys/devices/platform/soc/a84000.i2c/i2c-23/23-0049/input/
