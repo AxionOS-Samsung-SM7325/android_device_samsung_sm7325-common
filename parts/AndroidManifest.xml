@@ -134,6 +134,46 @@
             android:name=".charge.ChargeBoostService"
             android:exported="false" />
 
+        <!-- Front Camera Protection Ring -->
+        <activity
+            android:name=".camera.CameraRingActivity"
+            android:label="@string/camera_ring_title"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.android.settings.action.IA_SETTINGS" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.display" />
+            <meta-data
+                android:name="com.android.settings.icon"
+                android:resource="@drawable/ic_settings_camera_ring" />
+            <meta-data
+                android:name="com.android.settings.icon_tintable"
+                android:value="true" />
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/camera_ring_summary" />
+            <meta-data
+                android:name="com.android.settings.summary_uri"
+                android:value="content://org.lineageos.settings.summary/cameraRingSummary" />
+        </activity>
+
+        <service
+            android:name=".camera.CameraRingTileService"
+            android:icon="@drawable/ic_qs_camera_ring"
+            android:label="@string/camera_ring_qs_title"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+
         <!-- Performance / Thermal Profiles -->
         <activity
             android:name=".thermal.ThermalSettingsActivity"

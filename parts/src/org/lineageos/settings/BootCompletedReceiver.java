@@ -23,6 +23,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.util.Log;
 
+import org.lineageos.settings.camera.CameraRingUtils;
 import org.lineageos.settings.charge.BypassChargingUtils;
 import org.lineageos.settings.charge.ChargeBoostUtils;
 import org.lineageos.settings.thermal.ThermalUtils;
@@ -35,6 +36,7 @@ public class BootCompletedReceiver extends BroadcastReceiver {
     @Override
     public void onReceive(final Context context, Intent intent) {
         if (DEBUG) Log.d(TAG, "Received boot completed intent");
+        CameraRingUtils.INSTANCE.syncAvailability(context);
         ChargeBoostUtils.INSTANCE.startService(context);
         BypassChargingUtils.INSTANCE.restoreOnBoot(context);
         ThermalUtils.INSTANCE.startService(context);

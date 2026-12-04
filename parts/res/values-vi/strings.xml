@@ -57,6 +57,18 @@
     <string name="bypass_charging_qs_title">Sạc nhánh</string>
     <string name="bypass_charging_toast_enabled">Đã bật sạc nhánh (kích hoạt khi cắm sạc)</string>
     <string name="bypass_charging_toast_disabled">Đã tắt sạc nhánh</string>
+
+    <!-- Front Camera Protection Ring -->
+    <string name="camera_ring_title">Viền bảo vệ camera trước</string>
+    <string name="camera_ring_summary">Hiển thị vòng đen quanh lỗ camera khi dùng camera trước</string>
+    <string name="camera_ring_switch_title">Bật viền bảo vệ camera trước</string>
+    <string name="camera_ring_switch_summary">Vẽ vòng đen quanh phần khoét camera trước khi ứng dụng đang mở camera</string>
+    <string name="camera_ring_footer">Sử dụng lớp bảo vệ phần khoét của SystemUI quanh camera trước. Tắt nếu bạn muốn hiển thị toàn màn hình không viền đen quanh camera.</string>
+    <string name="camera_ring_qs_title">Viền camera</string>
+    <string name="camera_ring_toast_enabled">Đã bật viền bảo vệ camera trước</string>
+    <string name="camera_ring_toast_disabled">Đã tắt viền bảo vệ camera trước</string>
+    <string name="camera_ring_unsupported">Không hỗ trợ trên thiết bị này</string>
+
     <!-- Performance / Thermal Profiles -->
     <string name="thermal_title">Chế độ hiệu năng</string>
     <string name="thermal_summary">Chỉnh hiệu năng CPU/GPU theo nhu cầu</string>

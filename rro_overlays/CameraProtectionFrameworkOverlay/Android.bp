@@ -1,0 +1,9 @@
+//
+// SPDX-FileCopyrightText: 2026 Project Kernel Panic
+// SPDX-License-Identifier: Apache-2.0
+//
+
+runtime_resource_overlay {
+    name: "CameraProtectionFrameworkOverlay",
+    product_specific: true,
+}

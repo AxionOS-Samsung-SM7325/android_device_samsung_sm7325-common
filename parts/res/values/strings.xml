@@ -58,6 +58,18 @@
     <string name="bypass_charging_qs_title">Bypass Charging</string>
     <string name="bypass_charging_toast_enabled">Bypass charging enabled (active when plugged in)</string>
     <string name="bypass_charging_toast_disabled">Bypass charging disabled</string>
+
+    <!-- Front Camera Protection Ring -->
+    <string name="camera_ring_title">Front camera ring</string>
+    <string name="camera_ring_summary">Show black protection ring when front camera is active</string>
+    <string name="camera_ring_switch_title">Enable front camera ring</string>
+    <string name="camera_ring_switch_summary">Draw a protective black ring around the punch-hole cutout while the front camera is in use</string>
+    <string name="camera_ring_footer">Uses SystemUI cutout protection around the front camera. Toggle off if you prefer an unobstructed punch-hole area.</string>
+    <string name="camera_ring_qs_title">Camera Ring</string>
+    <string name="camera_ring_toast_enabled">Front camera ring enabled</string>
+    <string name="camera_ring_toast_disabled">Front camera ring disabled</string>
+    <string name="camera_ring_unsupported">Not supported on this device</string>
+
     <!-- Performance / Thermal Profiles -->
     <string name="thermal_title">Performance profiles</string>
     <string name="thermal_summary">Adjust CPU/GPU performance profiles</string>
