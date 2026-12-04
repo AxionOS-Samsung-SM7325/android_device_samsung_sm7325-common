@@ -377,3 +377,19 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # Inherit proprietary blobs
 $(call inherit-product, vendor/samsung/sm7325-common/sm7325-common-vendor.mk)
+
+# AxionOS
+AXION_MAINTAINER := Kỳ_Thiên_(Jiro)
+AXION_PROCESSOR := Snapdragon®_778G_5G
+TARGET_DISABLE_EPPE := true
+TARGET_ENABLE_BLUR := true
+TARGET_INCLUDE_AXFX := true
+HBM_SUPPORTED := false
+
+ifneq ($(WITH_GMS),true)
+TARGET_INCLUDES_LOS_PREBUILTS := true
+endif
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/ax_kernel_manager.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/ax_kernel_manager.xml \
+    $(LOCAL_PATH)/init/ax_init_lahaina.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ax_init_lahaina.rc
