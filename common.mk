@@ -406,3 +406,7 @@ endif
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/ax_kernel_manager.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/ax_kernel_manager.xml \
     $(LOCAL_PATH)/init/ax_init_lahaina.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ax_init_lahaina.rc
+
+# Browser
+PRODUCT_PACKAGES += \
+    ViaBrowser
