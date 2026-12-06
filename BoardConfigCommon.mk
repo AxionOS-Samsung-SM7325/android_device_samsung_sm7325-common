@@ -201,3 +201,6 @@ TARGET_SHIPS_AXION_KERNEL_MODULES := true
 TARGET_SUPPORTS_KERNEL_MANAGER := true
 TARGET_DISABLES_LIBPERF := false
 PERF_DEFAULT_GOV := schedutil
+
+# Dolby
+-include vendor/sony/dolby/BoardConfigDolby.mk

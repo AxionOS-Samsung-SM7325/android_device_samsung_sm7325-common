@@ -101,6 +101,8 @@ PRODUCT_PACKAGES += \
     libvolumelistener \
     libqti_vndfwk_detect.vendor:32
 
+TARGET_EXCLUDES_AUDIOFX := true
+
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/audio/configs/audio_effects.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects.xml \
     $(LOCAL_PATH)/audio/configs/audio_io_policy.conf:$(TARGET_COPY_OUT_VENDOR)/etc/audio_io_policy.conf\
@@ -391,12 +393,14 @@ PRODUCT_SOONG_NAMESPACES += \
 # Inherit proprietary blobs
 $(call inherit-product, vendor/samsung/sm7325-common/sm7325-common-vendor.mk)
 
+# Dolby
+$(call inherit-product-if-exists, vendor/sony/dolby/dolby.mk)
+
 # AxionOS
 AXION_MAINTAINER := Kỳ_Thiên_(Jiro)
 AXION_PROCESSOR := Snapdragon®_778G_5G
 TARGET_DISABLE_EPPE := true
 TARGET_ENABLE_BLUR := true
-TARGET_INCLUDE_AXFX := true
 HBM_SUPPORTED := true
 
 ifneq ($(WITH_GMS),true)
